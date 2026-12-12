@@ -67,14 +67,14 @@ function HouseMonogram({ light = false }: { light?: boolean }) {
       </span>
       <div className="flex flex-col leading-none">
         <span
-          className={`font-serif text-lg font-semibold uppercase tracking-[0.24em] sm:text-xl ${
+          className={`whitespace-nowrap font-serif text-base font-semibold uppercase tracking-[0.2em] sm:text-lg ${
             light ? "text-white" : "text-[#0E0E0D]"
           }`}
         >
           HUMAYUN ALAMGIR
         </span>
         <span
-          className={`mt-1 text-[8px] font-medium uppercase tracking-[0.34em] ${
+          className={`mt-1 whitespace-nowrap text-[8px] font-medium uppercase tracking-[0.3em] ${
             light ? "text-[#C4A265]" : "text-[#8C6D3B]"
           }`}
         >
@@ -312,7 +312,7 @@ export function FlagshipStorefront() {
               <HouseMonogram />
             </a>
 
-            <nav className="ml-2 hidden items-center gap-5 xl:gap-6 lg:flex">
+            <nav className="ml-2 hidden items-center gap-4 xl:gap-6 lg:flex">
               {(
                 [
                   ["Couture", "All"],
@@ -326,7 +326,7 @@ export function FlagshipStorefront() {
                   key={label}
                   type="button"
                   onClick={() => scrollToCollection(cat)}
-                  className={`text-[11px] font-medium uppercase tracking-[0.18em] transition-colors ${
+                  className={`whitespace-nowrap text-[11px] font-medium uppercase tracking-[0.16em] transition-colors ${
                     activeCategory === cat
                       ? "text-[#0E0E0D] underline decoration-[#C4A265] underline-offset-8"
                       : "text-[#5C5952] hover:text-[#0E0E0D]"
@@ -337,7 +337,7 @@ export function FlagshipStorefront() {
               ))}
               <a
                 href="#boutiques"
-                className="text-[11px] font-medium uppercase tracking-[0.18em] text-[#5C5952] hover:text-[#0E0E0D]"
+                className="whitespace-nowrap text-[11px] font-medium uppercase tracking-[0.16em] text-[#5C5952] hover:text-[#0E0E0D]"
               >
                 Boutiques
               </a>
@@ -365,7 +365,7 @@ export function FlagshipStorefront() {
             <button
               type="button"
               onClick={() => openFittingFor()}
-              className="hidden items-center gap-1.5 border border-[#0E0E0D] bg-[#0E0E0D] px-3.5 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#FAF8F4] transition-colors hover:bg-[#8C6D3B] hover:border-[#8C6D3B] md:inline-flex"
+              className="hidden shrink-0 items-center gap-1.5 whitespace-nowrap border border-[#0E0E0D] bg-[#0E0E0D] px-3.5 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#FAF8F4] transition-colors hover:border-[#8C6D3B] hover:bg-[#8C6D3B] md:inline-flex"
             >
               <Calendar className="h-3.5 w-3.5 text-[#E4C992]" />
               Book Fitting
